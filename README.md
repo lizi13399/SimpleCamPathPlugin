@@ -34,7 +34,7 @@ The project file references `Game.dll`, `Jundroo.Common.dll`, `UnityEngine.dll`,
 
 ### Install SimpleCamPathPlugin
 
-1. Obtain or build `SimpleCamPathPlugin.dll`.
+1. Obtain `SimpleCamPathPlugin.dll` from [here](https://github.com/lizi13399/SimpleCamPathPlugin/releases/latest) or build `SimpleCamPathPlugin.dll`.
 2. Copy the DLL into the BepInEx plugin folder:
 
    ```text

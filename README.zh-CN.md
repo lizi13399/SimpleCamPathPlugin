@@ -34,7 +34,7 @@ SimpleCamPathPlugin 是一个用于 SimplePlanes 2 的 BepInEx 相机路径编�
 
 ### 安装 SimpleCamPathPlugin
 
-1. 获取或从源码编译 `SimpleCamPathPlugin.dll`。
+1. 从[这里](https://github.com/lizi13399/SimpleCamPathPlugin/releases/latest)获取或从源码编译 `SimpleCamPathPlugin.dll`。
 2. 将 DLL 复制到 BepInEx 插件目录：
 
    ```text
